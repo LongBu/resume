@@ -2,8 +2,7 @@
 
 Edit `resume_common.yaml` for résumé content and the `.j2` files for presentation.
 
-Install Python 3.15 and a Python 3.15 compatible Pipenv (verified with
-Pipenv 2026.10.5). Install the locked Python dependencies with `pipenv sync`
+Install uv. Run `uv sync --locked` to set up Python 3.15 and install the locked Python dependencies,
 and frontend build dependencies with `npm ci`. Run `make render` to copy the selected Lucide icons, render the
 HTML, Markdown, and LaTeX outputs, and compile the Tailwind stylesheet.
 

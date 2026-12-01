@@ -1,6 +1,6 @@
 # Define variables
-PIPENV = pipenv
-PYTHON = $(PIPENV) run python
+UV = uv
+PYTHON = $(UV) run --locked python
 RENDER_SCRIPT = render.py
 LATEX ?= docker run --rm -v "$(CURDIR):/data" fbenz/pdflatex pdflatex
 
@@ -21,5 +21,5 @@ pdf: render
 
 # Lint YAML files
 yamllint:
-	$(PIPENV) run yamllint resume_common.yaml
+	$(UV) run --locked yamllint resume_common.yaml
 
