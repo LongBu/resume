@@ -11,7 +11,7 @@ Experience:
 
 
 - **Capital One, Cambridge, MA**\
-*Principal Associate Software Engineer - August 2022 – September 2026*\
+*Principal Associate Software Engineer - Aug 2022 – Sep 2026*\
 
     - Led modernization of legacy infrastructure into independently deployable AWS services using Python, TypeScript, Lambda, Fargate, and DynamoDB, establishing reusable architectural patterns adopted by four engineering teams.
 

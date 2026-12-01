@@ -18,7 +18,7 @@ github_repo: null
 experience:
 - company: Capital One
   location: Cambridge, MA
-  date: August 2022 – September 2026
+  date: Aug 2022 – Sep 2026
   title: Principal Associate Software Engineer
   points:
   - Led modernization of legacy infrastructure into independently deployable AWS services using Python, TypeScript,
