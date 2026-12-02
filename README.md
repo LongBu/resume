@@ -71,7 +71,7 @@ Skills:
 
 
 ### AI & Developer Tooling:
-  * LLM-Powered Engineering Agents, Claude, Windsurf, OpenSpec, LangChain, Specification-Driven Development, Code Generation, Automated Verification
+  * LLM-Powered Engineering Agents, Claude, Windsurf, OpenSpec, LangChain, Retrieval-Augmented Generation (RAG), Specification-Driven Development, Code Generation, Automated Verification
 
 
 ### Frontend:
